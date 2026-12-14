@@ -5,7 +5,7 @@
     "**/.server/**/*",
     "**/.client/**/*",
     ".react-router/types/**/*",
-    "worker-configuration.d.ts",
+    ".cloudflare/types",
     "workers/**/*"
   ],
   "compilerOptions": {

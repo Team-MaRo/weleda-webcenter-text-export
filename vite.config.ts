@@ -58,7 +58,7 @@ export default defineConfig({
     // Vitest (clashes with the test environment setup, same as reactRouter).
     ...(isCloudflare && !isVitest
       ? [
-          cloudflare({viteEnvironment: {name: 'ssr'}})]
+          cloudflare()]
       : []),
     tailwindcss(),
     // Must run before reactRouter so its scan sees the post-transform source
@@ -121,6 +121,8 @@ export default defineConfig({
         ]
       : []),
   ],
+  // Worker source maps land in the Build Output, which `cf deploy` uploads.
+  ...(isCloudflare ? {environments: {ssr: {build: {sourcemap: true}}}} : {}),
   resolve: {
     tsconfigPaths: true,
     alias: {
