@@ -4,9 +4,9 @@ allowBuilds:
   esbuild: true
   sharp: true
   # workerd ships prebuilt binaries; its postinstall isn't required for
-  # `wrangler types` / `react-router build` (the CF SSR target builds fine
+  # `cf workers types` / `react-router build` (the CF SSR target builds fine
   # without it), so leave it unbuilt to keep installs lean. Flip to true only
-  # if local `wrangler dev`/`deploy` need the build step.
+  # if local `cf dev`/`deploy` need the build step.
   workerd: false
 
 overrides:
