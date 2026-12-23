@@ -4,7 +4,7 @@
   inputs = {
     # Branch ref (not SHA): `nix flake update` resolves to the latest commit,
     # and Dependabot's nix ecosystem watches the resulting flake.lock.
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
     # Shared scripts + lib helpers. `follows` keeps a duplicate nixpkgs out
     # of flake.lock.
@@ -46,8 +46,8 @@
             pnpmDeps = pkgs.fetchPnpmDeps {
               inherit (finalAttrs) pname version src;
               pnpm = pkgs.pnpm_12;
-              fetcherVersion = 3;
-              hash = "sha256-NPnbIvqzuUkIcLYuITQmdrEvLRxZGeNfnH4URfcwacs=";
+              fetcherVersion = 5;
+              hash = "sha256-VcmrHFIJEz1SNJgQvW4nCjWWf16f2H9nB71sUl/CE/M=";
             };
 
             # Skip fixupPhase. patchShebangs / patchELF would rewrite every
@@ -113,7 +113,6 @@
             brotliSupport = false;
             zstdSupport = false;
             ldapSupport = false;
-            rtmpSupport = false;
             http3Support = false;
             websocketSupport = false;
           };
