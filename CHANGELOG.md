@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.2.5](https://github.com/Team-MaRo/weleda-webcenter-text-export/compare/3.2.4...3.2.5) (2026-12-23)
+
+
+### 🐛 Bug Fixes
+
+* drop removed rtmpSupport from curl override ([b581a03](https://github.com/Team-MaRo/weleda-webcenter-text-export/commit/b581a03a8fe6a396a1a91f8c945405bdf6efb774))
+* patch vulnerable cross-spawn ([1e95c33](https://github.com/Team-MaRo/weleda-webcenter-text-export/commit/1e95c33d62297e653bee4e38a7f93ceae1d0eb12))
+* patch vulnerable semver ([1c6760a](https://github.com/Team-MaRo/weleda-webcenter-text-export/commit/1c6760aa561ba57ef64132a3cf46d46ffef8321a))
+* update katex and minimatch to patched versions ([4b78adf](https://github.com/Team-MaRo/weleda-webcenter-text-export/commit/4b78adf718ef066e2563d2a14547bada0ea9953f))
+* upgrade pnpm deps fetcher to version 5 ([21757b3](https://github.com/Team-MaRo/weleda-webcenter-text-export/commit/21757b359940a0610c5cc6b1a74340ea73e47737))
+
 ## [3.2.4](https://github.com/Team-MaRo/weleda-webcenter-text-export/compare/3.2.3...3.2.4) (2026-11-24)
 
 
